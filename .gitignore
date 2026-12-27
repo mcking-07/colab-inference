@@ -1,0 +1,22 @@
+# env variables
+.env
+.env.*
+!.env.example
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# os artifacts
+.DS_Store
+
+# python caches
+.ruff_cache/
+__pycache__/
+*.pyc
+
+# python environments
+.pyenv/
+.venv/
+
+# log files
+*.log
